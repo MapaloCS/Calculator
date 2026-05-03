@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap');
+    </style>
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+    <title>Calculator - Fuan</title>
+</head>
+<body>
+    <h1>Calculator - Made By Fuan</h1>
+    
+    <table id="table">
+        <tr>
+            <td>
+                <span id="output">--</span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <button class="clear" onclick="clearDisplay()">C</button>
+                <button class="operator" onclick="appendOperation('/')">/</button>
+                <button class="operator" onclick="appendOperation('*')">*</button>
+                <button class="operator" onclick="appendOperation('-')">-</button>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <button class="numbutton" type="button" onclick="num1()">1</button>
+                <button class="numbutton" type="button" onclick="num2()">2</button>
+                <button class="numbutton" type="button" onclick="num3()">3</button>
+                <button class="operator" type="button" onclick="addition()">+</button>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <button class="numbutton" type="button" onclick="num4()">4</button>
+                <button class="numbutton" type="button" onclick="num5()">5</button>
+                <button class="numbutton" type="button" onclick="num6()">6</button>
+                <button class="operator" type="button" onclick="equals()">=</button>
+
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <button class="numbutton" type="button" onclick="num7()">7</button>
+                <button class="numbutton" type="button" onclick="num8()">8</button>
+                <button class="numbutton" type="button" onclick="num9()">9</button>
+                <button class="numbutton" type="button" onclick="num0()">0</button>
+            </td>
+        
+        </tr>
+
+
+    </table>
+
+
+<form name="employee-form" onsubmit="return ValidateForm()" method="post">
+        <div class="form-group">
+        <label for="fname">First Name:</label>
+        <input type="text" id="fname" name="fname" size="50"> <br>
+
+    <input type="submit" value="Submit">
+</form>
+
+</body>
+</html>
